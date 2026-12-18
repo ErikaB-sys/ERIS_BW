@@ -113,3 +113,11 @@ And let it run.
 ### *From old material, new life.*
 
 **ERIS_BW — the workshop for sustainable H0 locomotive upcycling.**
+
+---
+
+<sub><strong>Manufacturer documentation and copyright</strong></sub>
+
+<sub>We use manufacturers’ manuals, spare parts lists and technical drawings solely as references for maintaining, repairing and modifying our own model railway vehicles. All rights remain with the respective rights holders. These documents are excluded from any project license. We grant no permission to reuse or redistribute them.</sub>
+
+<sub>If you hold the rights to a document hosted here and would like it removed, please <a href="https://github.com/ErikaB-sys/ERIS_BW/issues/new">open an issue</a> identifying the file. We will remove it on request.</sub>
